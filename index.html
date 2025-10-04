@@ -1,45 +1,240 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Khaled Mohamed – Portfolio</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      text-align: center;
-      padding: 50px;
-      background: linear-gradient(135deg, #1e3c72, #2a5298);
-      color: #fff;
-    }
-    h1 {
-      font-size: 3rem;
-      margin-bottom: 0.5rem;
-    }
-    p {
-      font-size: 1.2rem;
-      margin-top: 0;
-    }
-    a {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 10px 20px;
-      background: #fff;
-      color: #2a5298;
-      text-decoration: none;
-      border-radius: 6px;
-      transition: background 0.3s;
-    }
-    a:hover {
-      background: #ddd;
-    }
-  </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Khaled Mohamed — Senior Backend Engineer (Java/Kotlin)</title>
+  <meta name="description" content="Senior Backend Engineer in Berlin specializing in Java, Kotlin, Spring Boot, microservices, and cloud-native architectures." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <h1>👋 Hello, I'm Khaled Mohamed</h1>
-  <p>This is a test page for my personal website on GitHub Pages.</p>
-  <p>If you see this page, deployment is working ✅</p>
-  <a href="https://github.com/khaledengineer" target="_blank">Visit my GitHub</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="avatar" aria-hidden="true">KM</div>
+        <div>
+          <h1 class="name">Khaled Mohamed</h1>
+          <p class="tagline">Senior Backend Engineer — Java & Kotlin · Spring Boot · Microservices · AWS</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Building reliable, scalable backend systems.</h2>
+      <p>I design and deliver cloud-native microservices, identity & access solutions (Keycloak), data pipelines, and event-driven architectures — with a focus on performance, resilience, and developer experience.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#contact">Contact Me</a>
+        <a class="btn ghost" href="https://github.com/khaledengineer" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/khaled-mosaad-mohamed/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container grid-2">
+      <div>
+        <h3>About</h3>
+        <p>I’m a Senior/Staff-level Backend Engineer based in Berlin. I specialize in Java and Kotlin with Spring Boot, building secure, multi-tenant platforms and mission-critical services. I enjoy simplifying complex systems, mentoring teams, and turning business requirements into robust, production-ready solutions.</p>
+      </div>
+      <ul class="facts">
+        <li><strong>Location:</strong> Berlin, Germany</li>
+        <li><strong>Languages:</strong> Arabic (native), English (excellent), German (basic)</li>
+        <li><strong>Focus:</strong> Microservices · IAM/Keycloak · Event-Driven · Data Ingestion · DevOps practices</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="experience" class="section alt">
+    <div class="container">
+      <h3>Experience</h3>
+
+      <article class="experience-card">
+        <header>
+          <h4>Senior Software Engineer (Java/Kotlin) — Heycar (Mobility Trader)</h4>
+          <span class="meta">Berlin, Germany · Sep 2021 – Present</span>
+        </header>
+        <ul>
+          <li>Designed and scaled multi-tenant backend microservices for web & mobile, ensuring high availability and global readiness.</li>
+          <li>Built data ingestion and synchronization pipelines for vehicle datasets and dealer tooling; integrated Salesforce for lead conversion.</li>
+          <li>Implemented and customized Keycloak for multi-tenant admin and access control.</li>
+          <li>Supported core functions across teams with a focus on reliability, observability, and CI/CD.</li>
+        </ul>
+        <div class="tech">Java · Kotlin · Spring Boot · Quarkus · PostgreSQL · Keycloak · Elasticsearch · AWS (EKS, Kinesis, SQS, DynamoDB) · Terraform · Docker/Kubernetes · CircleCI</div>
+      </article>
+
+      <article class="experience-card">
+        <header>
+          <h4>Technical Lead Java Developer — Accenture</h4>
+          <span class="meta">Riga, Latvia · Aug 2019 – Aug 2021</span>
+        </header>
+        <p>Led a shared services platform (MyPMO), unifying Jira/Excel/SharePoint workflows for project oversight and automation.</p>
+        <ul>
+          <li>Modernized microservices architecture; introduced reactive programming and event-driven patterns.</li>
+          <li>Implemented Activiti-7 for manager approvals and automated workflows; drove cross-team integrations.</li>
+        </ul>
+        <div class="tech">Java 11 · Spring (Boot, Data, Security) · Kafka · RxJava3 · Splunk · Docker/Kubernetes · AWS (DynamoDB, EKS, S3) · PostgreSQL</div>
+      </article>
+
+      <article class="experience-card">
+        <header>
+          <h4>Senior Java Software Developer — Vodafone Shared Services</h4>
+          <span class="meta">Cairo, Egypt · Jun 2017 – Jul 2019</span>
+        </header>
+        <p>Built DXL, a shared middleware serving payments, subscriptions, and accounts for Vodafone markets; migrated legacy stacks to cloud-native.</p>
+        <ul>
+          <li>Adopted reactive integrations for responsiveness and scale; implemented auto-scaling for MSR & API Gateway.</li>
+          <li>Migrated Portugal WebMethods to Pivotal PKS with full CI/CD and Kubernetes orchestration.</li>
+        </ul>
+        <div class="tech">Java 8 · Spring · RxJava2 · Kafka · MongoDB · Splunk · Docker/Kubernetes · Ansible · Helm · Jenkins/GoCD · Pivotal PKS</div>
+      </article>
+
+      <article class="experience-card">
+        <header>
+          <h4>Senior Java Software Developer — Appzone Ltd.</h4>
+          <span class="meta">Cairo, Egypt · Apr 2016 – May 2017</span>
+        </header>
+        <p>Built “Lastmile”, a logistics/delivery platform with real-time tracking and BPMN-driven workflows.</p>
+        <ul>
+          <li>Event-driven lifecycle for pickup, delivery, returns; admin authorization layers for multi-hub operations.</li>
+          <li>Real-time dashboards and optimized vehicle allocation and routing.</li>
+        </ul>
+        <div class="tech">Java 8 · Spring Boot/Data/Security/OAuth2 · PostgreSQL · Couchbase · Cassandra · Kafka/Streams · WebSockets · Eureka · Zuul · Swagger</div>
+      </article>
+
+      <details class="more">
+        <summary>Show earlier roles</summary>
+        <article class="experience-card compact">
+          <header>
+            <h4>Java Software Developer — Citglobal (Vericash)</h4>
+            <span class="meta">Giza, Egypt · Jan 2015 – Mar 2016</span>
+          </header>
+          <p>Payments platform for financial institutions; automated deployments, ATM simulator for testing, MongoDB archiving tool.</p>
+        </article>
+        <article class="experience-card compact">
+          <header>
+            <h4>Java Software Developer — Active Digital Development</h4>
+            <span class="meta">Cairo, Egypt · Mar 2014 – Dec 2014</span>
+          </header>
+          <p>Built Korabia football prediction game with CMS, social integrations, and secure Spring-based backend.</p>
+        </article>
+      </details>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="container">
+      <h3>Skills</h3>
+      <div class="chips">
+        <span>Java</span><span>Kotlin</span><span>Spring Boot</span><span>Quarkus</span><span>Keycloak</span><span>OAuth2</span>
+        <span>Microservices</span><span>Event-Driven</span><span>Kafka</span><span>Elasticsearch</span><span>PostgreSQL</span>
+        <span>MongoDB</span><span>AWS</span><span>Terraform</span><span>Docker</span><span>Kubernetes</span><span>CI/CD</span>
+        <span>JUnit 5</span><span>Testcontainers</span><span>Cucumber</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section alt">
+    <div class="container">
+      <h3>Selected Work</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Multi-tenant IAM with Keycloak</h4>
+          <p>Custom realm/client setup, token flows, and admin tooling for a multi-tenant platform with granular RBAC and SSO.</p>
+          <footer><a href="#contact" class="text-link">Ask me about the architecture</a></footer>
+        </article>
+        <article class="card">
+          <h4>Vehicle Data Pipeline</h4>
+          <p>Ingestion, deduplication, and sync pipelines for large automotive datasets with observability and backpressure controls.</p>
+        </article>
+        <article class="card">
+          <h4>DXL Middleware</h4>
+          <p>Shared backend layer powering payments, subscriptions, and accounts across markets; cloud-native migration and autoscaling.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="section">
+    <div class="container">
+      <h3>Education</h3>
+      <p><strong>B.Sc., Faculty of Computers and Information</strong> — Menoufia University, Egypt</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container grid-2">
+      <div>
+        <h3>Contact</h3>
+        <p>Open to senior/backend roles, consulting, or short-term architecture engagements.</p>
+        <ul class="contact-list">
+          <li><strong>Email:</strong> <a href="mailto:engkhaledmos3ad@gmail.com">engkhaledmos3ad@gmail.com</a></li>
+          <li><strong>Phone:</strong> <a href="tel:+491728352392">+49 172 835 2392</a></li>
+          <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/khaled-mosaad-mohamed/" target="_blank" rel="noopener">khaled-mosaad-mohamed</a></li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/khaledengineer" target="_blank" rel="noopener">github.com/khaledengineer</a></li>
+          <li><strong>Location:</strong> Berlin, Germany</li>
+        </ul>
+      </div>
+      <form class="contact-form" name="contact" netlify>
+        <input type="hidden" name="form-name" value="contact">
+        <label>Full name
+          <input name="name" type="text" required />
+        </label>
+        <label>Email
+          <input name="email" type="email" required />
+        </label>
+        <label>Message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button class="btn primary" type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Khaled Mohamed</span>
+      <a href="resume.pdf" target="_blank" rel="noopener">Download Resume (PDF)</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Khaled Mohamed",
+    "jobTitle": "Senior Backend Engineer",
+    "email": "mailto:engkhaledmos3ad@gmail.com",
+    "telephone": "+49 172 835 2392",
+    "url": "https://khaledengineer.github.io",
+    "sameAs": [
+      "https://github.com/khaledengineer",
+      "https://www.linkedin.com/in/khaled-mosaad-mohamed/"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Berlin",
+      "addressCountry": "DE"
+    },
+    "knowsAbout": ["Java", "Kotlin", "Spring Boot", "Keycloak", "Microservices", "AWS", "Kafka"]
+  }
+  </script>
 </body>
 </html>
-
